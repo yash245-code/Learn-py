@@ -1,7 +1,6 @@
 # While loop programs for better control flow
 
 # All the important imports for any of the programs
-from ast import While
 import random
 
 
