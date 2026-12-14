@@ -38,8 +38,18 @@ for i in range(1, n+1):
 for i in range(n-1, 0, -1):
     print(" " * (n-1) + "*" * (2 * i - 1))
 
-#7.
-number = 78
-for i in range(1, 10):
-    print(i)
-print()
+#7. Hollow Square
+n = 5
+for i in range(n):
+    for j in range(n):
+        if i == 0  or i == n-1 or j == 0 or j == n-1:
+            print("*", end=" ")
+        else:
+            print(" ", end=" ")
+    print()
+
+#8. Multiplication Table Grid
+for i in range(1, 6):
+    for j in range(1, 6):
+        print(f"{ i * j:> 4}", end=" ")
+    print()
