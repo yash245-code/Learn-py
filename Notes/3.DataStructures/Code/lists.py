@@ -1,6 +1,9 @@
 # Now it is time to get started with lists
 
 #1. Creating, Indexing and Slicing
+from calendar import c
+
+
 fruits = ['apple', 'banana','cherry', 'mango', 'kiwi']
 print(fruits[0], fruits[-1])
 print(fruits[1:4])
@@ -55,3 +58,17 @@ print('Total\t: ', sum(marks))
 print('Average\t: ',sum(marks) / len(marks))
 print('Highest\t: ', max(marks), 'at index', marks.index(max(marks)))
 print('Lowest\t: ',min(marks))
+# For gap between programs.
+print()
+
+#6. Alias vs Copy
+a = [1, 2, 3]
+b = a
+c = a.copy()
+b.append(4)
+print(a, b, c)
+print(a is b, a is c)
+x = [[1], [2]]
+y = x.copy()
+y[0].append(9)
+print(x)
