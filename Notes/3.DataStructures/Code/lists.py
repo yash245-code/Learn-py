@@ -2,6 +2,7 @@
 
 #1. Creating, Indexing and Slicing
 from calendar import c
+from enum import unique
 
 
 fruits = ['apple', 'banana','cherry', 'mango', 'kiwi']
@@ -72,3 +73,55 @@ x = [[1], [2]]
 y = x.copy()
 y[0].append(9)
 print(x)
+# For gap between programs.
+print()
+
+#7. Second largest number
+nums = [14, 39, 7, 39, 25, 8]
+unique = sorted(set(nums), reverse=True)
+print('Second largest : ', unique[1] if len(unique)>1 else 'None')
+largest = second = float('-inf')
+for n in nums:
+    if n > largest:
+        second, largest = largest, n
+    elif largest > n > second:
+        second = n
+print('Without sorting : ', second)
+# For gap between programs.
+print()
+
+#8. Remove duplicate, keep order
+data = [3, 1, 3, 2, 1, 5]
+result = []
+for i in data:
+    if x not in result:
+        result.append(x)
+print(result)
+print(list(dict.fromkeys(data)))
+# For gap between programs.
+print()
+
+#9. Reverse and rotate.
+nums = [1 ,2, 3, 4, 5, 6]
+k = 3
+print(nums[k:] + nums[:k])
+print(nums[-k:] + nums[:-k])
+rev = []
+for x in nums:
+    rev.insert(0, x)
+print(rev)
+# For gap between programs.
+print()
+
+#10. Nested List (Matrix)
+matrix = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+for row in matrix:
+    print(row, 'sum =', sum(row))
+print(matrix[1][2])
+transposed = []
+for j in range(3):
+    new_row = []
+    for i in range(3):
+        new_row.append(matrix[i][j])
+    transposed.append(new_row)
+print(transposed)
