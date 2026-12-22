@@ -125,3 +125,6 @@ for j in range(3):
         new_row.append(matrix[i][j])
     transposed.append(new_row)
 print(transposed)
+
+#. sagar
+print("Hello my name is sagar joshi")
